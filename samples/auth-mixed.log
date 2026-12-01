@@ -1,0 +1,9 @@
+2026-11-20 14:03:11 ERROR auth: login failed for user alice
+2026-11-20 14:03:15 INFO  web: GET /index.html 200
+2026-11-20 14:04:02 WARN  disk: /var at 85%
+2026-11-20 14:05:40 ERROR auth: login failed for user bob
+2026-11-20 14:05:41 INFO  web: GET /about.html 200
+2026-11-20 14:06:10 ERROR web: GET /admin 500
+2026-11-20 14:07:00 ERROR auth: login failed for user alice
+2026-11-20 14:08:30 INFO  web: GET /index.html 200
+2026-11-20 14:09:00 ERROR auth: token expired for session 7f3a

@@ -1,5 +1,7 @@
 # sysprobe
 
+![Project Screenshot](Screenshot 2026-12-01 at 16.23.02.png)
+
 A read-only Bash tool that answers the first questions on a Linux support call:
 *Is the machine healthy, is the service up, and what do the logs say?* It puts
 system, log, service, and network evidence on one screen and saves a
